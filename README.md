@@ -20,19 +20,20 @@ Every year, millions of tons of perishables spoil in transit or rot in cold-stor
 
 ---
 
-## 🏗 System Architecture
+## 🏗 System Architecture & Intelligence
 
-The FreshFlow architecture relies on a highly decoupled Full-Stack setup optimized for concurrency. 
+FreshFlow AI leverages a sophisticated, highly decoupled architecture blending deterministic systems with an advanced multi-agent orchestrator.
 
-### 1. Frontend (`/`) 
-- **Framework:** Next.js 14, React, Tailwind CSS 
-- **Visualizations:** Custom topology renders via `react-simple-maps`, financial graphing via `recharts`.
-- **State:** Decoupled `Context API` caching synchronized via resilient API intercepts pulling via HTTP boundaries.
+### 🧠 AI & Multi-Agent Framework (Backend)
+- **LangGraph Orchestrator:** Acts as the cognitive engine, structurally managing execution paths across the multi-agent hive.
+- **7-Agent Autonomous Swarm:** Utilizes specialized micro-agents—including *DemandAgent*, *InventoryAgent*, *ShelfLifeAgent*, *LogisticsAgent*, *PricingAgent*, *ProcurementAgent*, and *RiskAgent*—to concurrently process disjoint supply chain signals and reach a deterministic consensus.
+- **Algorithmic Tradeoff Engine:** Processes dynamic edge scenarios (like *Cold Storage Failures* or *Transit Delays*) through an asynchronous evaluation pipeline that mathematically scores expected waste vs. transit costs.
+- **Persistent Audit Ledger:** Built on **FastAPI**, **SQLAlchemy ORM**, and **SQLite/PostgreSQL**. Every autonomous action, simulated disruption, or dynamic markdown is securely logged in a ledger table for compliance and algorithmic explainability.
 
-### 2. Backend (`/backend`)
-- **Framework:** Python, FastAPI pipeline, Pydantic Schema validations.
-- **Core Orchestrator:** Asynchronous Decision Engine using algorithmic tradeoff scoring logic to recommend actionable routes based on margin decay limits.
-- **Database:** SQLAlchemy ORM interfacing with a transaction-ledger-style SQLite database (`freshflow.db`). Contains persistent audit logs of every algorithmic disruption or intervention sequence.
+### 🗺 Geospatial Intelligence & UI (Frontend)
+- **Real-Time Topology Renders:** The **Next.js 14** & **React** frontend leverages interactive **Geospatial Intelligence** (`react-simple-maps`) to visually map out South Indian supply routes. It inherently computes route feasibility matrices based precisely on live coordinate proximity.
+- **High-Fidelity Telemetry:** Fully interactive UI components designed using **Tailwind CSS** and dynamic graphing (`recharts`) to present deeply complex 72-hour decay trajectories and financial multi-strategy tradeoff matrixes. 
+- **Resilient Polling:** Decoupled Context API streams seamlessly intercept backend server changes, automatically shielding the user from latency using client-calculated data fallbacks.
 
 ---
 
